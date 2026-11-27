@@ -1,0 +1,5 @@
+variant,artix7_luts,artix7_dsps,cyclonev_alms,cyclonev_dsp_blocks,io_pins,artix7_part,vivado_version,cyclonev_part,quartus_version
+narrow_6,1236,24,990,32,72,xa7a100tcsg324-1I,2021.2,5CGXFC3B6F23C6,24.1std.0 Lite
+narrow_10,1236,24,990,32,120,xa7a100tcsg324-1I,2021.2,5CGXFC3B6F23C6,24.1std.0 Lite
+wide_6,3545,24,1456,48,68,xa7a100tcsg324-1I,2021.2,5CGXFC3B6F23C6,24.1std.0 Lite
+wide_10,3544,24,1457,48,100,xa7a100tcsg324-1I,2021.2,5CGXFC3B6F23C6,24.1std.0 Lite
